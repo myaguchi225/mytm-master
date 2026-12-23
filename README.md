@@ -5,6 +5,7 @@
 
 ## 出典とライセンス
 - © OpenStreetMap contributors（https://www.openstreetmap.org/copyright）
+- 道の駅の一部の位置は、国土地理院の住所検索（https://maps.gsi.go.jp/）で公式の住所から求めました。
 - データのライセンスは ODbL 1.0（Open Database License。https://opendatacommons.org/licenses/odbl/1-0/）。LICENSE を見てください。
 - 入浴の辞書・読みの辞書は事実（名前・読みなど）だけを書いています。
 
@@ -14,6 +15,7 @@
 - `roads_links.json.gz`：ランプの線
 - `facilities_highway.json.gz`：IC・SIC・JCT・SA・PA・料金所（表示の名前・読み・英語・ローマ字）
 - `facilities_michinoeki.json.gz`：道の駅
+- `stamp_rallies.json.gz`：道の駅スタンプラリーと対象の道の駅
 - `facilities_general.json.gz`：一般道の施設（高速の施設にならなかった IC・SIC・JCT と、一般道の PA。近くの一般道の種類・番号・名前 `road` つき）
 - `points.json.gz`：施設の点（入口・出口などの role・向き・行き先）
 - `structures.json.gz`：名前のあるトンネル・橋
